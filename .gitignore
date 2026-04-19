@@ -1,0 +1,31 @@
+# ========== 忽略 根目录所有其他文件夹 ==========
+csi-bench-dataset/
+engine/
+load/
+model/
+result_analysis/
+results/
+scripts/
+configs/
+data/
+dataset/
+logs/
+pipeline_steps_detailed/
+
+# ========== 忽略 根目录所有文件 ==========
+LICENSE
+README.md
+requirements.txt
+.bash_history
+.bashrc
+.gitconfig
+.viminfo
+.wget-hsts
+.workshop.log
+.workshop.log.last
+
+# ========== 强制保留 CSI_system 文件夹 ==========
+!CSI_system/
+
+# ========== 【核心】单独忽略 CSI_system 里的 data 文件夹 ==========
+CSI_system/data/

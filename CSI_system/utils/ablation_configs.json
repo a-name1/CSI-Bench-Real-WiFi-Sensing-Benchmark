@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Full_Pipeline",
+        "op_switches": {"denoise": true, "agc": true, "wls": true, "resample": true, "spline": true, "pca": true}
+    },
+    {
+        "name": "No_Denoise",
+        "op_switches": {"denoise": false, "agc": true, "wls": true, "resample": true, "spline": true, "pca": true}
+    },
+    {
+        "name": "No_WLS",
+        "op_switches": {"denoise": true, "agc": true, "wls": false, "resample": true, "spline": true, "pca": true}
+    },
+    {
+        "name": "No_resample",
+        "op_switches": {"denoise": true, "agc": true, "wls": false, "resample": false, "spline": true, "pca": true}
+    },
+    {
+        "name": "No_Spline",
+        "op_switches": {"denoise": true, "agc": true, "wls": false, "resample": true, "spline": false, "pca": true}
+    },
+    {
+        "name": "No_PCA",
+        "op_switches": {"denoise": true, "agc": true, "wls": false, "resample": true, "spline": true, "pca": false}
+    }
+]
